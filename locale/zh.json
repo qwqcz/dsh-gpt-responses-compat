@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GPT Responses 工具兼容",
+    "description": "自动识别名称含 GPT 的模型，仅为 Responses 请求中未指定 strict 的函数工具补上 strict:false，保留可选参数，避免 pwsh 被强制附带权限升级字段。Chat Completions、显式 strict 设置、命令、权限和缓存均不变。安装后无需重复配置密钥；禁用插件即可停止修复。适用于当前 DSH 0.2.2-rc.5 的 Fetch 传输，不处理 WebSocket 传输。"
+  }
+}

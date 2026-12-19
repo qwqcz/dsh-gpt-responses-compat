@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GPT Responses tool compatibility",
+    "description": "Detects GPT model names and adds strict:false only to unspecified function tools in Responses requests, preserving optional arguments. Leaves Chat Completions, explicit strict settings, commands, permissions and caching unchanged. Reuses existing credentials. Disable the plugin to stop patching. Targets DSH 0.2.2-rc.5 Fetch transport; WebSocket requests are not patched."
+  }
+}

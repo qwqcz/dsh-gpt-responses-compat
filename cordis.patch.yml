@@ -1,0 +1,3 @@
+- insert:
+    - id: gpt-responses-compat
+      name: dsh-gpt-responses-compat

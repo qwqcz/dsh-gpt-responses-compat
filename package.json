@@ -1,0 +1,17 @@
+{
+  "name": "dsh-gpt-responses-compat",
+  "version": "1.0.0",
+  "description": "Automatically preserve optional GPT function-tool arguments in Responses requests without changing Chat Completions or permissions.",
+  "type": "module",
+  "license": "MIT",
+  "author": "QWQCZ",
+  "repository": { "type": "git", "url": "git+https://github.com/QWQCZ/dsh-gpt-responses-compat.git" },
+  "homepage": "https://github.com/QWQCZ/dsh-gpt-responses-compat#readme",
+  "bugs": { "url": "https://github.com/QWQCZ/dsh-gpt-responses-compat/issues" },
+  "keywords": ["dsh-plugin", "deepseek-harness", "openai", "responses", "tool-calling"],
+  "engines": { "node": ">=22", "dsh": "0.2.2-rc.5" },
+  "exports": { ".": "./index.js", "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg" },
+  "files": ["index.js", "compat.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md", "LICENSE", "CHANGELOG.md"],
+  "scripts": { "test": "node --test test/compat.test.mjs" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}
