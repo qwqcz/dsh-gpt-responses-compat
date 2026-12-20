@@ -4,7 +4,7 @@
 
 它不是 GPT-6.2 → GPT-6.3 协议转换器，也不局限于这两个型号：名称包含 `gpt` 且满足下述请求条件的模型都可能匹配。
 
-本项目仅通过 GitHub 分发，**未发布 npm**。无需安装依赖或构建。
+本项目通过 npm 与 GitHub Releases 分发。无需安装依赖或构建。
 
 ## 修复的问题
 
@@ -24,6 +24,15 @@
 Chat Completions（`/chat/completions`）、非 GPT、其他 HTTP 请求一律原样传递。用户明确的 `strict:true` 或 `strict:false` 保持不变。支持 namespace 中的函数工具及 input 中的 additional_tools；顺序保持不变。
 
 ## 安装
+
+### 从 npm 安装
+
+1. 打开 DSH 的「插件」→「添加插件」，输入包名 `dsh-gpt-responses-compat`（或指定版本 `dsh-gpt-responses-compat@1.0.0`）。
+2. 启用「GPT Responses 工具兼容」，核对安装结果；若宿主提示需要重启，按提示操作。
+
+npm 包页面：[dsh-gpt-responses-compat](https://www.npmjs.com/package/dsh-gpt-responses-compat)。也可以在本地运行 `npm install dsh-gpt-responses-compat@1.0.0`。
+
+### 从 GitHub Release 安装
 
 1. 打开 [GitHub Releases](https://github.com/QWQCZ/dsh-gpt-responses-compat/releases)，下载版本附件 `dsh-gpt-responses-compat-1.0.0.tgz`。
 2. 在 DSH 的「插件」→「添加插件」中选择该 `.tgz`。
@@ -77,6 +86,7 @@ node --test test/compat.test.mjs
 - 原包已包含可读 JavaScript，不涉及反编译；原包引用的测试文件没有打进包中。
 - 本仓库的回归测试为本次 GitHub 发布新增，不声称恢复了原始测试。
 - 本次补充仓库元数据、MIT 许可证文件和文档；打包后的运行逻辑与原包一致。
+- 1.0.0 已发布到 npm（[dsh-gpt-responses-compat](https://www.npmjs.com/package/dsh-gpt-responses-compat)）；GitHub Releases 仍提供同名 `.tgz` 附件。
 - 只分发这个插件，不包含账号、密钥、DSH 安装目录或个人配置。
 
 官方依据：

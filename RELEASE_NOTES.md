@@ -4,11 +4,11 @@
 
 ## 安装
 
-1. 下载本 Release 的 `dsh-gpt-responses-compat-1.0.0.tgz` 附件。
-2. 在 DSH「插件」→「添加插件」中选择该文件，并启用「GPT Responses 工具兼容」。
-3. 如宿主提示需要重启，按提示操作；无需重新填写上游地址或密钥。
+1. 在 DSH「插件」→「添加插件」中输入 npm 包名 `dsh-gpt-responses-compat`（或 `dsh-gpt-responses-compat@1.0.0`）。
+2. 也可以下载本 Release 的 `dsh-gpt-responses-compat-1.0.0.tgz` 附件，在「添加插件」中选择该文件。
+3. 启用「GPT Responses 工具兼容」；如宿主提示需要重启，按提示操作；无需重新填写上游地址或密钥。
 
-本项目仅通过 GitHub 分发，未发布 npm。GitHub 自动生成的 Source code 压缩包不是插件安装包。
+npm 包页面：https://www.npmjs.com/package/dsh-gpt-responses-compat 。GitHub 自动生成的 Source code 压缩包不是插件安装包。
 
 ## 范围与限制
 
@@ -20,6 +20,6 @@
 
 ## 公开源码
 
-运行 JavaScript 从原 1.0.0 安装包直接提取并保持原样。本次补充 GitHub 元数据、MIT 许可证、说明和新编写的离线回归测试；测试不读取真实凭据、不调用付费模型。安装包已重新打包以包含公开发布文档，和原始本地安装包不保证二进制相同。
+运行 JavaScript 从原 1.0.0 安装包直接提取并保持原样。本次补充 GitHub 元数据、MIT 许可证、说明和新编写的离线回归测试；测试不读取真实凭据、不调用付费模型。安装包已重新打包以包含公开发布文档，并发布到 npm，和原始本地安装包不保证二进制相同。
 
 完整测试方法和限制见仓库 README。

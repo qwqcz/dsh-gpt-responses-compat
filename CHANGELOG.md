@@ -1,7 +1,8 @@
 # Changelog
 
-## 1.0.0 — First GitHub publication
+## 1.0.0 — First GitHub and npm publication
 
+- Published to npm as `dsh-gpt-responses-compat@1.0.0` and to GitHub Releases.
 - Preserves the JavaScript runtime from the supplied `dsh-gpt-responses-compat-1.0.0.tgz`.
 - Adds `strict: false` only to function tools that do not already declare `strict`, within matching GPT HTTP Responses requests.
 - Supports nested namespace tools and `additional_tools` input entries.
